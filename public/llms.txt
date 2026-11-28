@@ -194,6 +194,7 @@
 - [介護施設 集客・マーケティング 悩み｜無料AIツールで月10時間削減できた話](https://okomari.smilefactory-rakuai.com/articles/86bee576.html): 介護施設の集客・マーケティングの悩みをChatGPTとLINE公式・Canva・Googleフォームで解決。月14時間→4時間に削減した管理者の実例とプロンプト例を紹介します。
 - [自動車整備業 顧客対応の自動化 改善したい｜今日から始められるAI活用3ステップ](https://okomari.smilefactory-rakuai.com/articles/86d15b95.html): 自動車整備業の顧客対応を自動化したい方へ。ChatGPTと無料ツールで月25時間削減した町工場の実例を、今日から使える3ステップで具体的に解説します。
 - [クリーニング店 予約管理の効率化 効率化｜ChatGPTを使った具体的なやり方](https://okomari.smilefactory-rakuai.com/articles/86f3493d.html): クリーニング店の予約管理をChatGPTと無料ツールで月54時間削減した実例。集荷調整・LINE自動応答・顧客カルテの作り方を解説。
+- [花屋 SNS投稿の作成 人手不足で回らない → AIに任せたら楽になった話](https://okomari.smilefactory-rakuai.com/articles/874697ff.html): 花屋のSNS投稿作成に悩むオーナーがChatGPTとCanvaで月20時間→4時間に削減した具体的手順と導入後の売上変化を解説。
 - [保育園・幼稚園 口コミ対応 効率化｜ChatGPTを使った具体的なやり方](https://okomari.smilefactory-rakuai.com/articles/8764605f.html): 保育園・幼稚園の口コミ対応をChatGPTで効率化する方法を、園長の実例で解説。返信プロンプト例、無料ツール活用、月4時間削減のビフォーアフターを紹介します。
 - [不動産業 スタッフ教育の効率化 やり方がわからない｜初心者でもできるAI活用術](https://okomari.smilefactory-rakuai.com/articles/886a3521.html): 不動産業のスタッフ教育に悩む店長が、ChatGPTで月42時間の指導を9時間に削減した実例を初心者向けに解説します。
 - [学習塾 集客・マーケティング 改善したい｜今日から始められるAI活用3ステップ](https://okomari.smilefactory-rakuai.com/articles/887b88fe.html): 学習塾の集客をAIで改善する3ステップを塾長の実例で解説。月12時間→3時間、問い合わせ月1件→5件の成果
