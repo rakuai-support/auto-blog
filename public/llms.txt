@@ -212,6 +212,7 @@
 - [工務店・リフォーム業 業務マニュアル作成 改善したい｜今日から始められるAI活用3ステップ](https://okomari.smilefactory-rakuai.com/articles/8e6a8a30.html): 工務店・リフォーム業の業務マニュアル作成をAIで改善する3ステップを、川崎の工務店オーナーの実例で解説。月20時間を3時間に削減した具体的手順とプロンプト例を紹介します。
 - [自動車整備業 メニュー表・チラシ作成 効率化｜ChatGPTを使った具体的なやり方](https://okomari.smilefactory-rakuai.com/articles/8e735683.html): 自動車整備業のメニュー表・チラシ作成をChatGPTで効率化する具体的手順を、川崎の整備工場オーナー田中さんの実例で解説します。
 - [不動産業 売上データの分析 改善したい｜今日から始められるAI活用3ステップ](https://okomari.smilefactory-rakuai.com/articles/8e8eaff2.html): 不動産業の売上データ分析に悩む店長が、ChatGPTと無料ツールで月15時間を3時間に削減した実例を3ステップで解説します。
+- [クリーニング店 口コミ対応 改善したい｜今日から始められるAI活用3ステップ](https://okomari.smilefactory-rakuai.com/articles/9026e7f5.html): クリーニング店の口コミ対応をAIで改善する3ステップを解説。ChatGPTとLINE公式・Googleフォームで月8時間→1.5時間に削減した実例とプロンプト例を紹介します。
 - [学習塾 顧客対応の自動化 大変 → AIで解決した方法を全手順つきで紹介](https://okomari.smilefactory-rakuai.com/articles/91142056.html): 学習塾オーナーが月40時間の顧客対応をAIで10時間に削減した全手順を公開。無料ツールだけで実現できる具体策を解説。
 - [学習塾 多言語・インバウンド対応 効率化｜ChatGPTを使った具体的なやり方](https://okomari.smilefactory-rakuai.com/articles/9192c2c0.html): 学習塾の多言語・インバウンド対応をChatGPTで効率化する手順を実例で解説。LINE公式やGoogleフォーム活用で月24時間を6時間に削減した方法を紹介します。
 - [運送業 口コミ対応 改善したい｜今日から始められるAI活用3ステップ](https://okomari.smilefactory-rakuai.com/articles/922db298.html): 運送業の口コミ対応をAIで効率化する3ステップを、川崎の運送会社代表の事例で具体的に紹介します。
