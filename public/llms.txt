@@ -261,6 +261,7 @@
 - [保育園・幼稚園 顧客対応の自動化 やり方がわからない｜初心者でもできるAI活用術](https://okomari.smilefactory-rakuai.com/articles/aa8065ce.html): 保育園・幼稚園の顧客対応の自動化をChatGPTとLINE公式で月27時間削減した園長の実例を初心者向けに解説します。
 - [写真スタジオ 口コミ対応 悩み｜無料AIツールで月10時間削減できた話](https://okomari.smilefactory-rakuai.com/articles/abaf3b1d.html): 写真スタジオの口コミ対応 悩みを解決。ChatGPTと無料ツールで月14時間→月4時間に削減した実例とプロンプトを紹介。
 - [旅館・民宿 予約管理の効率化 悩み｜無料AIツールで月10時間削減できた話](https://okomari.smilefactory-rakuai.com/articles/abc3f2dc.html): 旅館・民宿の予約管理に悩む女将が、ChatGPTと無料ツールで月29時間削減した実例を紹介。今日から始められる手順を解説。
+- [美容室 経理作業の時短 悩み｜無料AIツールで月10時間削減できた話](https://okomari.smilefactory-rakuai.com/articles/abeecca0.html): 美容室オーナー田中さんが実践した経理時短術。ChatGPTとfreee会計で月15時間を4時間に削減した具体手順を公開。
 - [クリーニング店 在庫管理の改善 改善したい｜今日から始められるAI活用3ステップ](https://okomari.smilefactory-rakuai.com/articles/ad038b5a.html): クリーニング店の在庫管理を月6時間削減した実例。ChatGPTと無料ツールで今日から始める3ステップを店長目線で解説。
 - [運送業 集客・マーケティング 人手不足で回らない → AIに任せたら楽になった話](https://okomari.smilefactory-rakuai.com/articles/ad186b70.html): 運送業の集客・マーケティングをChatGPTと無料ツールで月20時間削減。川崎の運送会社社長の実例で具体的手順を解説。
 - [飲食店 SNS投稿の作成 人手不足で回らない → AIに任せたら楽になった話](https://okomari.smilefactory-rakuai.com/articles/ad8c5fa6.html): 飲食店のSNS投稿を月20時間から4時間に削減した創作和食店オーナーの実話ベース事例。ChatGPT・Canva・LINE公式活用の具体的プロンプトを公開。
