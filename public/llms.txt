@@ -290,6 +290,7 @@
 - [学習塾 口コミ対応 大変 → AIで解決した方法を全手順つきで紹介](https://okomari.smilefactory-rakuai.com/articles/c05619f2.html): 学習塾オーナー佐藤さんの実例で紹介。ChatGPTで口コミ対応を月12時間→2時間に削減した全手順とプロンプト例を公開。
 - [美容室 多言語・インバウンド対応 悩み｜無料AIツールで月10時間削減できた話](https://okomari.smilefactory-rakuai.com/articles/c0e9f400.html): 美容室の多言語・インバウンド対応の悩みを、ChatGPTと無料ツールで月10時間削減した実例を物語形式で解説。具体的プロンプトと手順を紹介します。
 - [印刷会社 多言語・インバウンド対応 改善したい｜今日から始められるAI活用3ステップ](https://okomari.smilefactory-rakuai.com/articles/c13452ed.html): 印刷会社の多言語・インバウンド対応をChatGPTとAIツールで改善する3ステップを、川崎市の印刷会社オーナー佐藤さんの事例で解説します。
+- [ペットショップ・動物病院 売上データの分析 大変 → AIで解決した方法を全手順つきで紹介](https://okomari.smilefactory-rakuai.com/articles/c18a015b.html): ペットショップ・動物病院の売上データ分析をAIで月16時間から3時間に削減した全手順を具体的プロンプト付きで解説します。
 - [農業 多言語・インバウンド対応 大変 → AIで解決した方法を全手順つきで紹介](https://okomari.smilefactory-rakuai.com/articles/c1d7ba2e.html): 観光いちご農園オーナーがChatGPTと無料ツールで多言語・インバウンド対応を月28時間削減した全手順を紹介します。
 - [写真スタジオ 在庫管理の改善 人手不足で回らない → AIに任せたら楽になった話](https://okomari.smilefactory-rakuai.com/articles/c1df3361.html): 写真スタジオの在庫管理をAIで月22時間→4.5時間に削減した実例。ChatGPTと無料ツールで実現する具体的手順を解説します。
 - [花屋 メニュー表・チラシ作成 人手不足で回らない → AIに任せたら楽になった話](https://okomari.smilefactory-rakuai.com/articles/c1ffe269.html): 花屋のメニュー表・チラシ作成をAIで効率化。ChatGPT＋Canvaで月8時間を1時間に削減した実例を紹介します。
