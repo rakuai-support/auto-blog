@@ -363,6 +363,7 @@
 - [ペットショップ・動物病院 予約管理の効率化 人手不足で回らない → AIに任せたら楽になった話](https://okomari.smilefactory-rakuai.com/articles/ef1d0cf1.html): 動物病院院長がChatGPTとSTORES予約・LINE公式で月45時間削減した実例。無料ツールだけで予約管理を効率化する具体的ステップを解説。
 - [印刷会社 口コミ対応 つらい・終わらない → AI導入で変わった実例](https://okomari.smilefactory-rakuai.com/articles/ef94c5fe.html): 印刷会社の口コミ対応がつらい・終わらない方へ。ChatGPTと無料ツールで月8時間→1.5時間に削減した実例を、具体的プロンプトと数字で解説します。
 - [不動産業 メニュー表・チラシ作成 大変 → AIで解決した方法を全手順つきで紹介](https://okomari.smilefactory-rakuai.com/articles/f0768b55.html): 不動産業のチラシ・マイソク作成に悩む店主が、ChatGPTとCanvaで月32時間削減した全手順をペルソナ事例で紹介。プロンプト例つき。
+- [旅館・民宿 スタッフ教育の効率化 やり方がわからない｜初心者でもできるAI活用術](https://okomari.smilefactory-rakuai.com/articles/f1088f22.html): 旅館・民宿のスタッフ教育をChatGPTと無料ツールで効率化する方法を、箱根の女将の事例で解説。月28時間の工数を8時間に削減した実践手順。
 - [歯科医院 予約管理の効率化 効率化｜ChatGPTを使った具体的なやり方](https://okomari.smilefactory-rakuai.com/articles/f13ab3db.html): 歯科医院の予約管理に悩む院長が、ChatGPTで月36時間の事務削減と無断キャンセル激減を実現した具体的な手順とプロンプト例を解説。
 - [自動車整備業 口コミ対応 効率化｜ChatGPTを使った具体的なやり方](https://okomari.smilefactory-rakuai.com/articles/f2fb3299.html): 自動車整備業の口コミ対応をChatGPTで効率化する具体的手順。月12時間を1.8時間に削減した実例とプロンプト集を紹介。
 - [美容室 メニュー表・チラシ作成 改善したい｜今日から始められるAI活用3ステップ](https://okomari.smilefactory-rakuai.com/articles/f3272eec.html): 美容室のメニュー表・チラシ作成の悩みをAIで解決。ChatGPTとCanvaで月12時間→3時間に削減した実例と具体的プロンプトを3ステップで紹介します。
